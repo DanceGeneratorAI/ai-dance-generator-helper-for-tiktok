@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "ตัวสร้างเต้น AI สำหรับ TikTok"
+  },
+  "extensionDescription": {
+    "message": "ส่งวิดีโอเต้นจาก TikTok ไปยัง DanceGenerator.AI ด้วยคลิกเดียวเพื่อใช้เป็นวิดีโออ้างอิงสำหรับสร้างเต้นด้วย AI"
+  },
+  "popupTitle": {
+    "message": "ตัวช่วยสร้างเต้น AI"
+  },
+  "popupTagline": {
+    "message": "เลือกวิดีโอ TikTok เป็นตัวอ้างอิงเต้นด้วยคลิกเดียว"
+  },
+  "manualTitle": {
+    "message": "วางลิงก์ TikTok"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "ส่ง"
+  },
+  "notTiktokPage": {
+    "message": "กรุณาเปิดส่วนขยายนี้บนหน้า TikTok"
+  },
+  "invalidUrl": {
+    "message": "กรุณาใส่ URL TikTok ที่ถูกต้อง"
+  },
+  "noVideoDetected": {
+    "message": "ไม่พบวิดีโอในหน้านี้ วางลิงก์ด้านล่างแทน"
+  },
+  "manualHelpTitle": {
+    "message": "วิธีรับลิงก์วิดีโอ:"
+  },
+  "manualStep1": {
+    "message": "เปิดวิดีโอ คลิกขวา → คัดลอกลิงก์"
+  },
+  "manualStep2": {
+    "message": "หรือกดปุ่มแชร์ → คัดลอกลิงก์"
+  },
+  "manualStep3": {
+    "message": "หรือคัดลอก URL จากแถบที่อยู่"
+  },
+  "visitSite": {
+    "message": "เยี่ยมชม dancegenerator.ai"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

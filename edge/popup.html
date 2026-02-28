@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DanceGen Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="icons/icon48.png" alt="" class="logo">
+      <div class="header-text">
+        <h1 data-i18n="popupTitle">AI Dance Generator Helper</h1>
+        <p class="tagline" data-i18n="popupTagline">One-click select TikTok videos as dance reference</p>
+      </div>
+    </div>
+
+    <!-- State: Not on TikTok -->
+    <div id="state-not-tiktok" class="state" style="display:none;">
+      <div class="message-box">
+        <svg class="icon-warning" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#fe2c55" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" y1="8" x2="12" y2="12"/>
+          <line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+        <p data-i18n="notTiktokPage">Please open this extension on a TikTok page</p>
+      </div>
+    </div>
+
+    <!-- State: Videos detected (single or multiple) -->
+    <div id="state-videos" class="state" style="display:none;">
+      <div class="content">
+        <div id="video-list" class="video-list"></div>
+      </div>
+    </div>
+
+    <!-- State: Fallback (no video detected) -->
+    <div id="state-fallback" class="state" style="display:none;">
+      <div class="message-box message-box--info">
+        <p data-i18n="noVideoDetected">No video detected on this page. Paste a link below instead.</p>
+      </div>
+    </div>
+
+    <!-- Manual paste section (visible on TikTok pages) -->
+    <div id="manual-section" class="manual-section" style="display:none;">
+      <div class="divider">
+        <span data-i18n="manualTitle">Paste a TikTok link</span>
+      </div>
+      <div class="paste-row">
+        <input type="text" id="input-url" class="input-url" data-i18n-placeholder="pastePlaceholder" placeholder="https://www.tiktok.com/@user/video/...">
+        <button id="btn-send" class="btn-send" data-i18n="send">Send</button>
+      </div>
+      <p id="paste-error" class="paste-error" style="display:none;" data-i18n="invalidUrl">Please enter a valid TikTok URL</p>
+      <div class="manual-help">
+        <p class="manual-help-title" data-i18n="manualHelpTitle">How to get a video link:</p>
+        <ol class="manual-help-steps">
+          <li data-i18n="manualStep1">Open a video, right-click → Copy link</li>
+          <li data-i18n="manualStep2">Or tap Share → Copy link</li>
+          <li data-i18n="manualStep3">Or copy the URL from the address bar</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="footer">
+      <a href="https://dancegenerator.ai" target="_blank" class="link" data-i18n="visitSite">Visit dancegenerator.ai</a>
+      <br>
+      <a href="mailto:support@dancegenerator.ai" class="link" data-i18n="supportEmail">support@dancegenerator.ai</a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

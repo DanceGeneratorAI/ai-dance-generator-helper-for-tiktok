@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "AI舞蹈生成器 for TikTok"
+  },
+  "extensionDescription": {
+    "message": "一键将 TikTok 舞蹈视频发送到 DanceGenerator.AI 作为 AI 舞蹈生成的参考视频"
+  },
+  "popupTitle": {
+    "message": "AI舞蹈生成器助手"
+  },
+  "popupTagline": {
+    "message": "从 TikTok 页面一键选择视频作为跳舞参考视频"
+  },
+  "manualTitle": {
+    "message": "粘贴 TikTok 链接"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "发送"
+  },
+  "notTiktokPage": {
+    "message": "请在 TikTok 页面使用此插件"
+  },
+  "invalidUrl": {
+    "message": "请输入有效的 TikTok 链接"
+  },
+  "noVideoDetected": {
+    "message": "未检测到视频，请在下方粘贴视频链接"
+  },
+  "manualHelpTitle": {
+    "message": "如何获取视频链接："
+  },
+  "manualStep1": {
+    "message": "打开视频后右键 → 复制链接"
+  },
+  "manualStep2": {
+    "message": "或点击分享按钮 → 复制链接"
+  },
+  "manualStep3": {
+    "message": "或直接复制地址栏的 URL"
+  },
+  "visitSite": {
+    "message": "访问 dancegenerator.ai"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "Trình tạo Nhảy AI cho TikTok"
+  },
+  "extensionDescription": {
+    "message": "Gửi video nhảy TikTok đến DanceGenerator.AI chỉ với một cú nhấp làm video tham khảo cho tạo nhảy bằng AI"
+  },
+  "popupTitle": {
+    "message": "Trợ lý Tạo Nhảy AI"
+  },
+  "popupTagline": {
+    "message": "Chọn video TikTok làm tham khảo nhảy chỉ với một cú nhấp"
+  },
+  "manualTitle": {
+    "message": "Dán liên kết TikTok"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "Gửi"
+  },
+  "notTiktokPage": {
+    "message": "Vui lòng mở tiện ích này trên trang TikTok"
+  },
+  "invalidUrl": {
+    "message": "Vui lòng nhập URL TikTok hợp lệ"
+  },
+  "noVideoDetected": {
+    "message": "Không phát hiện video trên trang này. Dán liên kết bên dưới."
+  },
+  "manualHelpTitle": {
+    "message": "Cách lấy liên kết video:"
+  },
+  "manualStep1": {
+    "message": "Mở video, nhấp chuột phải → Sao chép liên kết"
+  },
+  "manualStep2": {
+    "message": "Hoặc nhấn nút Chia sẻ → Sao chép liên kết"
+  },
+  "manualStep3": {
+    "message": "Hoặc sao chép URL từ thanh địa chỉ"
+  },
+  "visitSite": {
+    "message": "Truy cập dancegenerator.ai"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

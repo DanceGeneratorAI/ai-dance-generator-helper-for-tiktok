@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "AI 댄스 생성기 for TikTok"
+  },
+  "extensionDescription": {
+    "message": "TikTok 댄스 영상을 원클릭으로 DanceGenerator.AI에 전송하여 AI 댄스 생성의 참고 영상으로 사용"
+  },
+  "popupTitle": {
+    "message": "AI 댄스 생성기 도우미"
+  },
+  "popupTagline": {
+    "message": "TikTok 영상을 원클릭으로 댄스 참고 영상으로 선택"
+  },
+  "manualTitle": {
+    "message": "TikTok 링크 붙여넣기"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "전송"
+  },
+  "notTiktokPage": {
+    "message": "TikTok 페이지에서 이 확장 프로그램을 사용해 주세요"
+  },
+  "invalidUrl": {
+    "message": "유효한 TikTok URL을 입력해 주세요"
+  },
+  "noVideoDetected": {
+    "message": "이 페이지에서 영상을 감지하지 못했습니다. 아래에 링크를 붙여넣어 주세요."
+  },
+  "manualHelpTitle": {
+    "message": "영상 링크 가져오는 방법:"
+  },
+  "manualStep1": {
+    "message": "영상을 열고 우클릭 → 링크 복사"
+  },
+  "manualStep2": {
+    "message": "또는 공유 버튼 → 링크 복사"
+  },
+  "manualStep3": {
+    "message": "또는 주소창의 URL 복사"
+  },
+  "visitSite": {
+    "message": "dancegenerator.ai 방문"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "Generador de Baile AI para TikTok"
+  },
+  "extensionDescription": {
+    "message": "Envía videos de baile de TikTok a DanceGenerator.AI con un clic como referencia para generación de baile con IA"
+  },
+  "popupTitle": {
+    "message": "Generador de Baile AI Helper"
+  },
+  "popupTagline": {
+    "message": "Selecciona videos de TikTok como referencia de baile con un clic"
+  },
+  "manualTitle": {
+    "message": "Pegar enlace de TikTok"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "Enviar"
+  },
+  "notTiktokPage": {
+    "message": "Por favor, abre esta extensión en una página de TikTok"
+  },
+  "invalidUrl": {
+    "message": "Por favor, introduce una URL válida de TikTok"
+  },
+  "noVideoDetected": {
+    "message": "No se detectó ningún video en esta página. Pega un enlace abajo."
+  },
+  "manualHelpTitle": {
+    "message": "Cómo obtener el enlace de un video:"
+  },
+  "manualStep1": {
+    "message": "Abre un video, clic derecho → Copiar enlace"
+  },
+  "manualStep2": {
+    "message": "O toca el botón Compartir → Copiar enlace"
+  },
+  "manualStep3": {
+    "message": "O copia la URL de la barra de direcciones"
+  },
+  "visitSite": {
+    "message": "Visitar dancegenerator.ai"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

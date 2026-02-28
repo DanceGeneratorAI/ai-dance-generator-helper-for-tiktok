@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "AI Dance Generator Helper for TikTok"
+  },
+  "extensionDescription": {
+    "message": "One-click send TikTok dance videos to DanceGenerator.AI as reference videos for AI dance generation"
+  },
+  "popupTitle": {
+    "message": "AI Dance Generator Helper"
+  },
+  "popupTagline": {
+    "message": "One-click select TikTok videos as dance reference"
+  },
+  "manualTitle": {
+    "message": "Paste a TikTok link"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "Send"
+  },
+  "notTiktokPage": {
+    "message": "Please open this extension on a TikTok page"
+  },
+  "invalidUrl": {
+    "message": "Please enter a valid TikTok URL"
+  },
+  "noVideoDetected": {
+    "message": "No video detected on this page. Paste a link below instead."
+  },
+  "manualHelpTitle": {
+    "message": "How to get a video link:"
+  },
+  "manualStep1": {
+    "message": "Open a video, right-click → Copy link"
+  },
+  "manualStep2": {
+    "message": "Or tap the Share button → Copy link"
+  },
+  "manualStep3": {
+    "message": "Or copy the URL from the address bar"
+  },
+  "visitSite": {
+    "message": "Visit dancegenerator.ai"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}

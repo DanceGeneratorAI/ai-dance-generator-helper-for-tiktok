@@ -1,0 +1,50 @@
+{
+  "extensionName": {
+    "message": "AIダンスジェネレーター for TikTok"
+  },
+  "extensionDescription": {
+    "message": "TikTokのダンス動画をワンクリックでDanceGenerator.AIに送信し、AIダンス生成の参考動画として使用"
+  },
+  "popupTitle": {
+    "message": "AIダンスジェネレーター ヘルパー"
+  },
+  "popupTagline": {
+    "message": "TikTok動画をワンクリックでダンス参考動画に"
+  },
+  "manualTitle": {
+    "message": "TikTokリンクを貼り付け"
+  },
+  "pastePlaceholder": {
+    "message": "https://www.tiktok.com/@user/video/..."
+  },
+  "send": {
+    "message": "送信"
+  },
+  "notTiktokPage": {
+    "message": "TikTokページでこの拡張機能を使用してください"
+  },
+  "invalidUrl": {
+    "message": "有効なTikTokのURLを入力してください"
+  },
+  "noVideoDetected": {
+    "message": "このページで動画が検出されませんでした。下にリンクを貼り付けてください。"
+  },
+  "manualHelpTitle": {
+    "message": "動画リンクの取得方法："
+  },
+  "manualStep1": {
+    "message": "動画を開いて右クリック → リンクをコピー"
+  },
+  "manualStep2": {
+    "message": "または共有ボタン → リンクをコピー"
+  },
+  "manualStep3": {
+    "message": "またはアドレスバーのURLをコピー"
+  },
+  "visitSite": {
+    "message": "dancegenerator.ai を訪問"
+  },
+  "supportEmail": {
+    "message": "support@dancegenerator.ai"
+  }
+}
