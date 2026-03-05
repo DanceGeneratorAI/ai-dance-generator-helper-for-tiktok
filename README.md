@@ -14,8 +14,8 @@ Browser extension that bridges TikTok and [DanceGenerator.AI](https://dancegener
 
 | Browser | Link |
 |---------|------|
-| Chrome  | *Coming soon* |
-| Edge    | *Coming soon* |
+| Chrome  | [Install from Chrome Web Store](https://chromewebstore.google.com/detail/ai-dance-generator-helper/ndhkdbcfmcelblconggpphfdjdpggmah) |
+| Edge    | [Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/ai-dance-generator-helper/lemhjpabcggnkmhlfiipinochcjebkio) |
 | Firefox | *Coming soon* |
 
 ### Manual Install
